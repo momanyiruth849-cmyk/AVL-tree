@@ -1,0 +1,6 @@
+avl_tree
+avl_tree.exe
+*.o
+*.out
+.vscode/
+.idea/
