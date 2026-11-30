@@ -74,13 +74,6 @@ The new root becomes `45`, restoring AVL balance.
 
 ## Compile and run
 
-### Windows (MinGW)
-
-```bash
-g++ -std=c++11 -Wall -Wextra -pedantic main.cpp -o avl_tree.exe
-avl_tree.exe
-```
-
 ## Time complexity
 
 | Operation | Complexity |
@@ -89,8 +82,3 @@ avl_tree.exe
 | Balance factor calculation | O(1) |
 | Single rotation | O(1) |
 
-## Project files
-
-- `main.cpp` — complete C++ implementation.
-- `README.md` — assignment description, flowchart, explanation and instructions.
-- `.gitignore` — ignores compiled output files.
