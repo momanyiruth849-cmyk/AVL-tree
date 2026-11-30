@@ -81,13 +81,6 @@ g++ -std=c++11 -Wall -Wextra -pedantic main.cpp -o avl_tree.exe
 avl_tree.exe
 ```
 
-### Linux / macOS
-
-```bash
-g++ -std=c++11 -Wall -Wextra -pedantic main.cpp -o avl_tree
-./avl_tree
-```
-
 ## Time complexity
 
 | Operation | Complexity |
